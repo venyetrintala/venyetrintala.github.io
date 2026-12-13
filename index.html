@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venkat Yetrintala | Enterprise AI, from pilot to P&amp;L</title>
+<meta name="description" content="Venkat Yetrintala is a CTO and technology executive who turns enterprise AI into revenue: agentic platforms, Forward Deployed Engineering and PE value creation.">
+<meta property="og:title" content="Venkat Yetrintala | Enterprise AI, from pilot to P&amp;L">
+<meta property="og:description" content="CTO and technology executive turning enterprise AI into revenue, not pilots.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://venkaty.com">
+<meta property="og:image" content="https://venkaty.com/venkat.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #14161a;
+    --ink-soft: #4a4f58;
+    --ink-faint: #8a909a;
+    --paper: #faf8f4;
+    --paper-deep: #f1ede5;
+    --rule: #e2ddd3;
+    --accent: #c2410c;
+    --accent-soft: #fbe9df;
+    --night: #101318;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --max: 1120px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(250, 248, 244, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--rule);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-family: var(--serif); font-weight: 600; font-size: 20px; text-decoration: none; letter-spacing: -0.01em; }
+  .brand span { color: var(--accent); }
+  nav ul { display: flex; gap: 28px; list-style: none; }
+  nav ul a { text-decoration: none; font-size: 14px; font-weight: 500; color: var(--ink-soft); }
+  nav ul a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero { padding: 104px 0 88px; }
+  .hero-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 64px; align-items: center; }
+  .eyebrow {
+    font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 22px;
+  }
+  h1 {
+    font-family: var(--serif); font-weight: 600;
+    font-size: clamp(42px, 6vw, 72px); line-height: 1.02; letter-spacing: -0.025em;
+    margin-bottom: 28px;
+  }
+  h1 em { font-style: italic; font-weight: 400; color: var(--accent); }
+  .lede { font-size: 20px; color: var(--ink-soft); max-width: 600px; margin-bottom: 36px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 22px; border-radius: 999px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--ink); color: var(--paper); }
+  .btn-primary:hover { background: #000; }
+  .btn-ghost { border: 1.5px solid var(--ink); }
+  .portrait {
+    aspect-ratio: 4 / 5; border-radius: 6px;
+    background: linear-gradient(155deg, var(--paper-deep), #e6dfd2);
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+  }
+  /* Replace the initials with your photo: <img src="venkat.jpg" alt="Venkat Yetrintala"> */
+  .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .portrait .initials { font-family: var(--serif); font-size: 120px; font-weight: 400; color: var(--ink-faint); letter-spacing: -0.04em; }
+  .portrait::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--accent);
+  }
+
+  /* Proof numbers */
+  .proof { background: var(--night); color: var(--paper); padding: 72px 0; }
+  .proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
+  .stat-num { font-family: var(--serif); font-size: clamp(34px, 4vw, 48px); font-weight: 600; line-height: 1.05; letter-spacing: -0.02em; }
+  .stat-num .arrow { color: var(--accent); font-weight: 400; }
+  .stat-label { margin-top: 12px; font-size: 15px; color: #b9bec7; line-height: 1.5; }
+
+  /* Sections */
+  section.block { padding: 104px 0; border-bottom: 1px solid var(--rule); }
+  .section-head { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; margin-bottom: 56px; }
+  .section-num { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); padding-top: 12px; }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(32px, 4vw, 46px); line-height: 1.1; letter-spacing: -0.02em; }
+  .section-intro { margin-top: 18px; font-size: 18px; color: var(--ink-soft); max-width: 620px; }
+
+  /* Focus areas */
+  .focus-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+  .focus { background: var(--paper); padding: 40px; }
+  .focus h3 { font-family: var(--serif); font-size: 24px; font-weight: 600; margin-bottom: 12px; letter-spacing: -0.01em; }
+  .focus p { color: var(--ink-soft); font-size: 16px; }
+  .focus .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+
+  /* Work */
+  .work-list { list-style: none; }
+  .work-item { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; padding: 36px 0; border-top: 1px solid var(--rule); }
+  .work-item:last-child { border-bottom: 1px solid var(--rule); }
+  .work-meta { font-size: 14px; color: var(--ink-faint); font-weight: 500; }
+  .work-meta strong { display: block; color: var(--accent); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
+  .work-item h3 { font-family: var(--serif); font-size: 26px; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 10px; }
+  .work-item p { color: var(--ink-soft); }
+  .result { margin-top: 14px; display: inline-block; background: var(--accent-soft); color: #7c2d12; font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 4px; }
+
+  /* Writing */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card {
+    display: flex; flex-direction: column; justify-content: space-between;
+    background: #fff; border: 1px solid var(--rule); border-radius: 6px;
+    padding: 30px; text-decoration: none; min-height: 230px;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .card:hover { border-color: var(--ink); transform: translateY(-2px); }
+  .card .kind { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+  .card h3 { font-family: var(--serif); font-size: 22px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; margin-bottom: 10px; }
+  .card p { font-size: 15px; color: var(--ink-soft); }
+  .card .go { margin-top: 22px; font-size: 14px; font-weight: 600; }
+
+  /* Community + open source */
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .panel { border-radius: 6px; padding: 44px; }
+  .panel-dark { background: var(--night); color: var(--paper); }
+  .panel-dark p { color: #b9bec7; }
+  .panel-light { background: var(--paper-deep); }
+  .panel-light p { color: var(--ink-soft); }
+  .panel h3 { font-family: var(--serif); font-size: 28px; font-weight: 600; letter-spacing: -0.01em; margin: 12px 0 14px; overflow-wrap: anywhere; }
+  .panel .kind { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  .panel ul { margin: 18px 0 26px 18px; }
+  .panel li { margin-bottom: 6px; }
+  .panel-dark li { color: #d9dce1; }
+  .panel-light li { color: var(--ink-soft); }
+  .panel-dark .btn-ghost { border-color: var(--paper); color: var(--paper); }
+
+  /* About */
+  .about-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; }
+  .about-body p { font-size: 18px; color: var(--ink-soft); margin-bottom: 20px; }
+  .about-body p:first-child { font-family: var(--serif); font-size: 26px; line-height: 1.4; color: var(--ink); }
+  .facts { list-style: none; margin-top: 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; }
+  .facts li { font-size: 15px; color: var(--ink-soft); padding-left: 16px; position: relative; }
+  .facts li::before { content: ""; position: absolute; left: 0; top: 10px; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; }
+
+  /* Contact */
+  .contact { padding: 112px 0; text-align: center; }
+  .contact h2 { max-width: 760px; margin: 0 auto 20px; }
+  .contact p { color: var(--ink-soft); font-size: 18px; max-width: 560px; margin: 0 auto 36px; }
+  .contact .actions { justify-content: center; }
+
+  footer { border-top: 1px solid var(--rule); padding: 32px 0; font-size: 14px; color: var(--ink-faint); }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    nav ul { display: none; }
+    .hero { padding: 64px 0 56px; }
+    .hero-grid, .section-head, .work-item, .about-grid, .duo { grid-template-columns: 1fr; gap: 28px; }
+    .portrait { max-width: 320px; }
+    .proof-grid { grid-template-columns: repeat(2, 1fr); }
+    .focus-grid, .cards { grid-template-columns: 1fr; }
+    section.block { padding: 72px 0; }
+    .facts { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Venkat Yetrintala<span>.</span></a>
+    <ul>
+      <li><a href="#focus">Focus</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#writing">Writing</a></li>
+      <li><a href="#community">Community</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">CTO &middot; Enterprise AI &middot; Forward Deployed Engineering</p>
+      <h1>Enterprise AI, from pilot <em>to P&amp;L.</em></h1>
+      <p class="lede">I'm a technology executive who closes the gap most AI programs fall into: the space between what a platform can do and what customers actually realize. Over two decades I've helped grow a small font business into a global category leader, through private equity, an IPO and back again, and today I lead an AI-native rebuild built on agents, MCP and Forward Deployed Engineering.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contact">Start a conversation &rarr;</a>
+        <a class="btn btn-ghost" href="#writing">Read my thinking</a>
+      </div>
+    </div>
+    <div class="portrait" aria-label="Portrait of Venkat Yetrintala">
+      <img src="venkat.jpg" alt="Venkat Yetrintala" width="768" height="768">
+    </div>
+  </div>
+</header>
+
+<section class="proof" aria-label="Results">
+  <div class="wrap proof-grid">
+    <div>
+      <div class="stat-num">21 years</div>
+      <div class="stat-label">From architect to SVP and Chief Technology Officer</div>
+    </div>
+    <div>
+      <div class="stat-num">400K+</div>
+      <div class="stat-label">Fonts across 300+ languages on the platforms I lead</div>
+    </div>
+    <div>
+      <div class="stat-num">W3C</div>
+      <div class="stat-label">Web font standards work that helped bring fonts to the web</div>
+    </div>
+    <div>
+      <div class="stat-num">10+</div>
+      <div class="stat-label">Patents in web fonts, font delivery and font management</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="focus">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-num">01 &mdash; Focus</p>
+      <div>
+        <h2>Where I spend my time</h2>
+        <p class="section-intro">Most enterprise AI doesn't fail at the model. It fails at the last mile, where a capable platform meets messy data, undocumented workflows and a business that needs results this quarter.</p>
+      </div>
+    </div>
+    <div class="focus-grid">
+      <div class="focus">
+        <span class="tag">Value</span>
+        <h3>AI that reaches the P&amp;L</h3>
+        <p>Choosing the use cases that pay off, redesigning workflows rather than speeding them up, and measuring results a CFO and board will believe.</p>
+      </div>
+      <div class="focus">
+        <span class="tag">Platforms</span>
+        <h3>Agentic and agent-ready systems</h3>
+        <p>Model Context Protocol, agent-ready data and the governance, evaluation and fallback planning that let agents run in production safely.</p>
+      </div>
+      <div class="focus">
+        <span class="tag">Delivery</span>
+        <h3>Forward Deployed Engineering</h3>
+        <p>Building customer-facing engineering teams that take AI from demo to deployment inside the customer's own systems and workflows.</p>
+      </div>
+      <div class="focus">
+        <span class="tag">Ownership</span>
+        <h3>Technology for value creation</h3>
+        <p>Leading technology through private equity, an IPO, a decade as a public company and a take-private, with growth and margin expanding together.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-num">02 &mdash; Selected work</p>
+      <div>
+        <h2>Things I've built and led</h2>
+        <p class="section-intro">Twenty-one years at Monotype, from architect to SVP and Chief Technology Officer, serving a catalog of 400,000+ fonts across 300+ languages for customers including Amazon, Ford, GM and Global 2000 brands.</p>
+      </div>
+    </div>
+    <ul class="work-list">
+      <li class="work-item">
+        <div class="work-meta"><strong>Agentic AI</strong>Monotype Enterprise Connector</div>
+        <div>
+          <h3>Bringing brand governance into AI-native tools</h3>
+          <p>Launched an enterprise connector built on the Model Context Protocol that brings approved typography, licensing information and brand guidance directly into AI-native creative environments, so governance happens at the point of creation.</p>
+        </div>
+      </li>
+      <li class="work-item">
+        <div class="work-meta"><strong>Team model</strong>Forward Deployed Engineering</div>
+        <div>
+          <h3>An FDE function, built from zero</h3>
+          <p>Studied how Palantir, OpenAI, Snowflake and Databricks run forward deployed teams, then adapted the model to an established enterprise business to close the gap between platform capability and customer results.</p>
+        </div>
+      </li>
+      <li class="work-item">
+        <div class="work-meta"><strong>Value creation</strong>Platform and margin</div>
+        <div>
+          <h3>Six platforms into one, with growth and margin together</h3>
+          <p>Consolidated six e-commerce platforms inherited through acquisitions, held R&amp;D spend flat on a multi-year roadmap, and scaled a distributed engineering organization across the US, Europe and Asia.</p>
+          <span class="result">Margins expanded several-fold, with double-digit recurring revenue growth</span>
+        </div>
+      </li>
+      <li class="work-item">
+        <div class="work-meta"><strong>Business model</strong>Perpetual to SaaS</div>
+        <div>
+          <h3>Inventing the technology behind the subscription shift</h3>
+          <p>Invented desktop font sync, the foundation for moving from perpetual licensing to subscription, then later led the move to a SaaS business model and launched the SaaS platform.</p>
+        </div>
+      </li>
+      <li class="work-item">
+        <div class="work-meta"><strong>Standards</strong>Web fonts, 2009&ndash;2015</div>
+        <div>
+          <h3>Helping bring fonts to the web</h3>
+          <p>Spearheaded Monotype's web font transformation, took part in W3C web font standards work, and built technology partnerships with Google, Microsoft, Apple and Adobe. Built a cloud platform serving billions of page views a month.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="writing">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-num">03 &mdash; Writing</p>
+      <div>
+        <h2>Practical thinking on enterprise AI</h2>
+        <p class="section-intro">Field notes on what actually works: the failure modes, the team models, and the unglamorous parts that decide whether AI pays off.</p>
+      </div>
+    </div>
+    <div class="cards">
+      <!-- Replace each href with the post's own URL -->
+      <a class="card" href="https://www.linkedin.com/in/vyetrintala/recent-activity/all/" target="_blank" rel="noopener">
+        <div>
+          <p class="kind">Framework</p>
+          <h3>The Enterprise AI Scorecard</h3>
+          <p>Four measures that show whether enterprise AI is compounding value or just shifting costs.</p>
+        </div>
+        <span class="go">Read on LinkedIn &rarr;</span>
+      </a>
+      <a class="card" href="https://www.linkedin.com/in/vyetrintala/recent-activity/all/" target="_blank" rel="noopener">
+        <div>
+          <p class="kind">Guide</p>
+          <h3>Deploy your first MCP server this week</h3>
+          <p>Seven practical steps for technology leaders, and three questions to ask before approving one.</p>
+        </div>
+        <span class="go">Read on LinkedIn &rarr;</span>
+      </a>
+      <a class="card" href="https://www.linkedin.com/in/vyetrintala/recent-activity/all/" target="_blank" rel="noopener">
+        <div>
+          <p class="kind">Explainer</p>
+          <h3>Agentic RAG with a side of MCP</h3>
+          <p>Every AI buzzword, translated into a restaurant kitchen, for leaders who need the concepts without the jargon.</p>
+        </div>
+        <span class="go">Read on LinkedIn &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="community">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-num">04 &mdash; Community &amp; open source</p>
+      <div>
+        <h2>Sharing what works</h2>
+      </div>
+    </div>
+    <div class="duo">
+      <div class="panel panel-dark">
+        <p class="kind">Roundtable &middot; Launching 2027</p>
+        <h3>Enterprise AI for Executives</h3>
+        <p>A small, off-the-record roundtable in the Chicago northwest suburbs for senior leaders who own AI budgets and outcomes.</p>
+        <ul>
+          <li>One real deployment story per session, numbers included</li>
+          <li>No vendor pitches, no slides</li>
+          <li>Chatham House rule</li>
+        </ul>
+        <!-- Replace href with your Meetup or registration page -->
+        <a class="btn btn-ghost" href="#contact">Request an invitation &rarr;</a>
+      </div>
+      <div class="panel panel-light">
+        <p class="kind">Open source &middot; Apache 2.0</p>
+        <h3>enterprise-ai-pilot-to-pnl</h3>
+        <p>Field-tested tools for getting enterprise AI into production.</p>
+        <ul>
+          <li>Enterprise MCP server starter</li>
+          <li>Forward Deployed Engineering playbook</li>
+          <li>AI use-case scorecard and agent skills</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://github.com/venyetrintala/enterprise-ai-pilot-to-pnl" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="section-num">05 &mdash; About</p>
+    </div>
+    <div class="about-body">
+      <p>I started as a designer and co-founder of a small design and print shop in Hyderabad, and I've been building ever since.</p>
+      <p>I joined Monotype as an architect in 2005 and grew with it through private equity ownership, an IPO, more than a decade as a public company and a return to PE, rising to SVP and Chief Technology Officer. Along the way I helped bring fonts to the web, invented the technology behind the subscription shift, and built engineering teams across the US, Europe and Asia.</p>
+      <p>Today my work centers on one question: how do enterprises get AI out of pilots and into results? I write about it, build tools for it, and bring leaders together to compare notes on it.</p>
+      <ul class="facts">
+        <li>SVP &amp; CTO, Monotype</li>
+        <li>MBA, Keller Graduate School of Management</li>
+        <li>Kellogg Emerging C-Suite Leaders Program</li>
+        <li>10+ patents in font technology</li>
+        <li>Board Member, Transform A Life Foundation</li>
+        <li>Based in the Chicago area</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's talk about getting AI into production.</h2>
+    <p>I'm glad to hear from leaders, operators and investors working on enterprise AI, and I'm open to speaking, advisory and board conversations.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/vyetrintala" target="_blank" rel="noopener">Connect on LinkedIn &rarr;</a>
+      <!-- Set up this address with your domain provider, or replace it -->
+      <a class="btn btn-ghost" href="mailto:hello@venkaty.com">hello@venkaty.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Venkat Yetrintala</span>
+    <span>Views are my own.</span>
+  </div>
+</footer>
+
+</body>
+</html>
